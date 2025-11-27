@@ -1,0 +1,15 @@
+:root {
+  --link-active: rgba(71, 55, 255, 1);
+  --link-unactive: rgba(154, 158, 166, 1);
+  --heading: rgba(24, 30, 75, 1);
+  --desc: rgba(94, 98, 130, 1);
+  --primary: rgba(68, 117, 242, 1);
+  --placeholder: rgba(156, 156, 156, 1);
+  --border: rgba(222, 222, 222, 1);
+  --lighttext: rgba(154, 158, 166, 1);
+  --extrabold-shadow-dark: 0px 30px 60px 0px rgba(71, 74, 87, 0.25);
+  --bold-shadow-dark: 0px 15px 30px 0px rgba(0, 0, 0, 0.25);
+  --bold-shadow-primary: 0px 30px 60px 0px rgba(68, 117, 242, 0.25);
+  --normal-shadow-dark: 0px 15px 30px 0px rgba(0, 0, 0, 0.1);
+  --normal-shadow-primary: 0px 15px 30px 0px rgba(68, 117, 242, 0.1);
+}

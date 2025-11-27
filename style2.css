@@ -1,0 +1,26 @@
+.card-hover:hover {
+    transform: translateY(-8px);
+}
+
+.star-filled {
+    color: #fbbf24;
+    fill: #fbbf24;
+
+}
+       
+.promo-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;     /* CENTER gambar horizontal */
+    align-items: center;         /* CENTER vertical (kalau ada tinggi) */
+    margin: 30px 0;
+}
+
+.promo-banner {
+    display: block;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
